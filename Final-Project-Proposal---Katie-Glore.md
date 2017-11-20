@@ -11,15 +11,23 @@ possibly incorporating some kind of video depending on difficulty level.
 of a screen. I want to try very rudimentary methods of projection mapping to totally transform the set using   
 the projection. I’d also like the sketch to be interactive in some way, perhaps through different “skins”    
 that the user can choose to project onto the set to see the transformation.  
- 
+
+ > I’M INTERESTED IN THIS CARDBOARD SET! WILL IT BE MULTIPLE SHAPES OR A SOMETHING MORE OBJECTIVE SUCH AS A ROOM INTERIOR OR LANDSCAPE? COULD YOU ALSO LET ME KNOW THE DIMENSIONS? THIS CAN BE AN ESTIMATE. 
+
    I already understand the basics of creating different objects in a Processing environment, as well   
 as using state changes to create different “skins” for the set. I’d also like to explore the idea of using   
-arrays which could be animated across the set.   
+arrays which could be animated across the set. 
+
+> SAME THING - WHAT ARE THE "SKINS" AND WHAT SORT OF APPEARANCES ARE YOU THINKING ABOUT HERE?
+> DEPENDING ON WHAT THE SET OBJECTS AND SKINS ARE, YOU COULD ALSO LOOK INTO THE KEYSTONE LIBRARY: 
+https://fh-potsdam.github.io/doing-projection-mapping/processing-keystone/
 
    I need to research and learn more about simple projection mapping techniques for processing. I want to   
 look into different libraries that might make this easier to do in Processing, such as SurfaceMapperGUI.   
 I would like to focus on the integration of the Processing sketch with the projection on the set.   
 
+> THIS IS A DECENT REFERENCE FOR SURFACEMAPPERGUI:
+https://github.com/jasonwebb/SurfaceMapperGUI
 
 **November 15** - Proposal Due   
 
